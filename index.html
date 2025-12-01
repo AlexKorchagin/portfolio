@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Портфолио — Алексей Корчагин</title>
+    <link rel="stylesheet" href="./style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- Header -->
+    <header>
+      <div class="logo">Алексей Корчагин</div>
+      <nav>
+        <a href="#portfolio">Работы</a>
+        <a href="#about">Обо мне</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+    </header>
+
+    <!-- Hero -->
+    <section class="hero">
+      <h1>Привет</h1>
+      <p>
+        Делаю минималистичные плакаты, лендинги и графику, а также занимаюсь
+        разработкой собственных проектов
+      </p>
+      <a href="#portfolio" class="cta">Посмотреть работы</a>
+    </section>
+
+    <!-- Portfolio -->
+    <section id="portfolio" class="portfolio">
+      <h2>Портфолио</h2>
+
+      <div class="grid">
+        <!-- IMAGE EXAMPLE -->
+        <div class="item" onclick="openImage('assets/images/travis vinil.jpg')">
+          <img
+            src="assets/images/travis vinil.jpg"
+            alt="Работа 1"
+            loading="lazy"
+          />
+          <p>Обложка виниловой пластинки</p>
+        </div>
+
+        <!-- IMAGE EXAMPLE -->
+        <div class="item" onclick="openImage('assets/images/yeat vinil.jpg')">
+          <img
+            src="assets/images/yeat vinil.jpg"
+            alt="Работа 2"
+            loading="lazy"
+          />
+          <p>Обложка виниловой пластинки</p>
+        </div>
+
+        <!-- IMAGE EXAMPLE -->
+        <div class="item" onclick="openImage('assets/images/Curry_banner.jpg')">
+          <img
+            src="assets/images/Curry_banner.jpg"
+            alt="Работа 3"
+            loading="lazy"
+          />
+          <p>Спортивный баннер</p>
+        </div>
+
+        <div
+          class="item"
+          onclick="openImage('assets/images/skyeng/Frame 2.jpg')"
+        >
+          <img
+            src="assets/images/skyeng/Frame 2.jpg"
+            alt="Работа 4"
+            loading="lazy"
+          />
+          <p>Skyeng пост #1</p>
+        </div>
+
+        <div
+          class="item"
+          onclick="openImage('assets/images/skyeng/Frame 3.jpg')"
+        >
+          <img
+            src="assets/images/skyeng/Frame 3.jpg"
+            alt="Работа 5"
+            loading="lazy"
+          />
+          <p>Skyeng пост #2</p>
+        </div>
+
+        <div
+          class="item"
+          onclick="openImage('assets/images/skyeng/Frame 4.jpg')"
+        >
+          <img
+            src="assets/images/skyeng/Frame 4.jpg"
+            alt="Работа 6"
+            loading="lazy"
+          />
+          <p>Skyeng пост #3</p>
+        </div>
+
+        <div class="item" onclick="openImage('assets/images/charts/1.jpg')">
+          <img src="assets/images/charts/1.jpg" alt="Работа 7" loading="lazy" />
+          <p>Charts пост</p>
+        </div>
+
+        <div class="item" onclick="openImage('assets/images/charts/2.jpg')">
+          <img src="assets/images/charts/2.jpg" alt="Работа 7" loading="lazy" />
+          <p>Charts пост</p>
+        </div>
+
+        <div class="item" onclick="openImage('assets/images/charts/3.jpg')">
+          <img src="assets/images/charts/3.jpg" alt="Работа 7" loading="lazy" />
+          <p>Charts пост</p>
+        </div>
+
+        <div class="item" onclick="openImage('assets/images/charts.jpg')">
+          <img src="assets/images/charts.jpg" alt="Работа 7" loading="lazy" />
+          <p>Charts приложение</p>
+        </div>
+
+        <div class="item" onclick="openImage('assets/images/2-1.jpg')">
+          <img src="assets/images/2-1.jpg" alt="Работа 7" loading="lazy" />
+          <p>Charts приложение</p>
+        </div>
+
+        <div class="item" onclick="openImage('assets/images/2-2.jpg')">
+          <img src="assets/images/2-2.jpg" alt="Работа 7" loading="lazy" />
+          <p>Charts приложение</p>
+        </div>
+
+        <!-- PDF EXAMPLE -->
+        <div class="item" onclick="openPDF('assets/pdf/Domina.pdf')">
+          <img
+            src=" assets/pdf/domina_preview.jpg"
+            alt="Лендинг"
+            loading="lazy"
+          />
+
+          <p>Лендинг — Domina</p>
+        </div>
+
+        <div class="item" onclick="openPDF('assets/pdf/coffe_landing.pdf')">
+          <img
+            src="assets/pdf/coffe_landing_preview.jpg"
+            alt="Лендинг"
+            loading="lazy"
+          />
+
+          <p>Лендинг кофейни</p>
+        </div>
+
+        <div class="item" onclick="openPDF('assets/pdf/kaleido_landing.pdf')">
+          <img
+            src="assets/pdf/kaleido_landing_preview.jpg"
+            alt="Лендинг"
+            loading="lazy"
+          />
+
+          <p>Лендинг выставки</p>
+        </div>
+
+        <div class="item" onclick="openPDF('assets/pdf/architecture.pdf')">
+          <img
+            src="assets/pdf/architecture_preview.jpg"
+            alt="Лендинг"
+            loading="lazy"
+          />
+
+          <p>Лендинг музея</p>
+        </div>
+
+        <div class="item" onclick="openPDF('assets/pdf/brandbook.pdf')">
+          <img
+            src="assets/pdf/brandbook_preview.jpg"
+            alt="Лендинг"
+            loading="lazy"
+          />
+
+          <p>Brandbook</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="about">
+      <h2>Обо мне</h2>
+      <p>
+        Я создаю проекты, в которых соединяются дизайн, технология и аккуратный
+        минимализм. Мне близки чистые детали, ровные сетки, продуманные
+        интерфейсы и визуальная эстетика без лишнего. Я работаю с вебом,
+        мобильной разработкой и графикой — от постеров до интерфейсов и
+        полноценной логики приложений. <br />
+        В моей работе важно ощущение структуры и ясности. Я пишу код так же, как
+        делаю дизайн: последовательно, аккуратно и с вниманием к мелочам. Люблю
+        изучать новые инструменты, пробовать себя в разных форматах и доводить
+        проекты до завершённого вида. <br />
+        Сейчас я развиваю свои навыки в Go, React, TypeScript и React Native,
+        параллельно создавая проекты для портфолио и изучая дизайн-подходы,
+        которые помогают делать интерфейсы понятными и эстетичными.
+      </p>
+    </section>
+
+    <!-- Contacts -->
+    <section id="contacts" class="contacts">
+      <h2>Контакты</h2>
+      <p>
+        Почта:
+        <a href="mailto:korchagin.aleshka@gmail.com"
+          >korchagin.aleshka@gmail.com</a
+        >
+      </p>
+      <p>Telegram: @laflamex</p>
+    </section>
+
+    <!-- MODAL for images -->
+    <div id="modal" class="modal" onclick="closeModal()">
+      <img id="modal-img" src="" />
+    </div>
+
+    <script src="./main.js"></script>
+  </body>
+</html>
